@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metrology Basics</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Abdullaev Palwanbek, Metrologiya</div>
+
+<nav>
+<a href="#" onclick="openContact()">Baylanıs</a>
+<a href="#" onclick="openFeedback()">Usınıslar</a>
+<a href="#" onclick="openLogin()">Dizimnen ótiw</a>
+</nav>
+
+</header>
+
+<!-- CONTACT MODAL -->
+
+<div id="contactModal" class="modal">
+
+<div class="modal-content">
+    
+<span class="close" onclick="closeModal('contactModal')">&times;</span>
+    
+    
+<img src="myfoto.jpg" class="profile">
+    
+<p style="font-size: 20px;">Abdullaev Palwanbek</p>
+<p style="font-size: 20px;">Email: palwanbekabdullaev50@gmail.com</p>
+    
+</div>
+    
+</div>
+
+<!-- LOGIN MODAL -->
+
+<div id="loginModal" class="modal">
+
+<div class="modal-content">
+    
+<span class="close" onclick="closeModal('loginModal')">&times;</span>
+    
+<h2>Dizimnen ótiw</h2>
+<br>
+<p style="font-size: 22px;">Baylanıstı saqlaw hám jańalıqlar menen bólisiw maqsetinde dizimnen ótiwińizdi soraymız.</p>
+    
+<input type="email" id="userEmail" placeholder="Gmail adresińizdi kiritiń">
+    
+<button onclick="loginUser()">Kiritiw</button>
+    
+<p id="loginMessage"></p>
+    
+</div>
+    
+</div>
+    
+<!-- FEEDBACK MODAL -->
+
+<div id="feedbackModal" class="modal">
+
+<div class="modal-content">
+    
+<span class="close" onclick="closeModal('feedbackModal')">&times;</span>
+    
+<h2>Usınıslar</h2>
+    
+<textarea id="feedbackText" placeholder="Usınıslarıńızdı jazıp qaldıdırıń"></textarea>
+    
+<button onclick="sendFeedback()">Usınıslardı jiberiw</button>
+<br>
+<p id="feedbackMessage"></p>
+    
+</div>
+    
+</div>
+
+<section class="hero">
+
+<div class="hero-text">
+
+</div>
+
+</section>
+
+
+<section class="intro">
+
+<h1 style="color: rgb(77, 91, 137);">Metrologiyaġa kirisiw</h1>
+
+<p style="font-size: 20px;">
+<br>Metrologiya — bul dúnyadaġı hár bir ólshem artında turġan pàn bolıp, 
+telefonımızdaġı chiptan tartıp, kosmosqa ushırılatuġın raketalarġa shekem hàmme nàrse 
+tuwrı ólshemler arqalı islewin támiynleydi.
+<br>
+Metrologiya járdeminde insaniyat dári dozaların anıq belgilewge, zavodlarda júdá nazik 
+detallar islep shiġarıwġa, waqıt hámde aralıqtı joqarı dárejede anıqlıq penen ólshewge eristi.
+<br>Áyne usı anıqlıq sebep metrologiya zamanagóy texnologiya, medicina hám sanaat rawajınıń eń 
+ áhmiyetli tarawlarınıń biri esaplanadı.🔬
+</p>
+
+</section>
+
+<section class="topics">
+
+<h2>Kóbirek úyreniw</h2>  <!-- "Learn more" -->
+
+<div class="cards">
+
+<div class="card" onclick="openPage('history.html')">
+<img src="Metro1.jpg">
+<h3>Metrologiya Tariyxı</h3>
+<p>Atom saatı — eń anıq waqıt ólshewi</p>
+</div>
+
+<div class="card" onclick="openPage('types.html')">
+<img src="metro2.jpg">
+<h3>Kilogramm tariyxı hám jańa anıqlaması</h3>
+<p>⚖️ Kilogramm (2019-jıldan baslap)</p>
+</div>
+
+<div class="card" onclick="openPage('applications.html')">
+<img src="metro3.jpg">
+<h3>Metr tariyxı hám jaqtılıq tezligi</h3>
+<p>Metr — jaqtılıq tezligine tiykarlanǵan uzınlıq</p>
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+<p>Abdullaev Palwanbek, Metrologiya</p>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
